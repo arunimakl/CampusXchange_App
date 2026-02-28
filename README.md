@@ -2,27 +2,43 @@
   <img src="./img.png" alt="Project Banner" width="100%">
 </p>
 
-# [Project Name] 🎯
+# [CampusXchange ] 🎯
 
 ## Basic Details
 
-### Team Name: [Name]
+### Team Name: [Yeetcode]
 
 ### Team Members
-- Member 1: [Name] - [College]
-- Member 2: [Name] - [College]
+- Member 1: [Akhila Prakash] - [ College of Engineering Trivandrum]
+- Member 2: [Arunima K L] - [College of Engineering Trivandrum]
 
 ### Hosted Project Link
 [mention your project hosted link here]
 
 ### Project Description
-[2-3 lines about what your project does]
+[CampusXchange is a web-based campus marketplace that enables students to buy and sell second-hand books and study materials. It also provides a platform where students can list tutoring services and showcase their skills, allowing others to connect with them directly.]
 
 ### The Problem statement
-[What problem are you solving?]
+[Students often face difficulty in:
+
+Finding affordable second-hand academic books
+
+Selling their used study materials easily
+
+Connecting with peer tutors within campus
+
+Discovering skilled students for academic help]
 
 ### The Solution
-[How are you solving it?]
+[CampusXchange provides:
+
+A structured platform for selling and buying second-hand books
+
+A section to list tutors along with subject expertise
+
+A skill-sharing section where students can display and connect based on skills
+
+Direct contact information for easy communication]
 
 ---
 
